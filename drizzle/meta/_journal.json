@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776264597090,
+      "tag": "0000_lyrical_tinkerer",
+      "breakpoints": true
+    }
+  ]
+}
